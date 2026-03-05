@@ -1,0 +1,30 @@
+# Environment / secrets — NEVER commit these
+.env
+*.key
+*.pem
+
+# Logs
+trades.log
+*.log
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+
+# Virtual environments
+.venv/
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
