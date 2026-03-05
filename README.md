@@ -1,5 +1,8 @@
 # 🌙 NIGHT Token Trading Bot
 
+
+This project extends the Midnight Network with additional developer tooling.
+
 A terminal-based price monitor and auto-trader for the **$NIGHT** token on **BNB Smart Chain**, using **PancakeSwap V2** for execution and **CoinGecko** as the price feed. Built with Python, Web3.py, and Rich.
 
 > ⚠️ **Use at your own risk.** This bot interacts with real funds on a live blockchain. Always test with small amounts first. Nothing here is financial advice.
